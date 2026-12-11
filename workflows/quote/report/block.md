@@ -4,12 +4,9 @@ kind: leaf
 ports:
   in:
     scored: Json
+    rates: Json
   out:
     summary: Table
-params:
-  eur_per_usd:
-    dtype: float
-    default: 0.9
 env:
   python:
     - "pandas>=2.2"
