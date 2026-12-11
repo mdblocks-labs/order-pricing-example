@@ -1,0 +1,5 @@
+version: 1
+preset: ../presets/local.yaml
+on:
+  schedule: "0 7 * * 1-5"
+  timezone: Europe/Berlin
