@@ -1,0 +1,6 @@
+mdblocks: 1
+given:
+  rates: {"EUR":0.92,"GBP":0.79}
+  scored: [{"id":"A-100","total":324.0,"tier":"silver"},{"id":"A-101","total":1080.0,"tier":"gold"},{"id":"A-102","total":17.55,"tier":"standard"},{"id":"A-103","total":486.0,"tier":"silver"},{"id":"A-104","total":90.0,"tier":"standard"},{"id":"A-105","total":1440.0,"tier":"gold"}]
+expect:
+  summary: "@six-orders.01m9htnv2kn5zwvww5df6xfrtn.out.summary.arrow"
