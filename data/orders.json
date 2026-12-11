@@ -1,0 +1,8 @@
+[
+  {"id": "A-100", "qty": 3, "unit_price": 120.0},
+  {"id": "A-101", "qty": 40, "unit_price": 30.0},
+  {"id": "A-102", "qty": 1, "unit_price": 19.5},
+  {"id": "A-103", "qty": 12, "unit_price": 45.0},
+  {"id": "A-104", "qty": 5, "unit_price": 20.0},
+  {"id": "A-105", "qty": 2, "unit_price": 800.0}
+]
